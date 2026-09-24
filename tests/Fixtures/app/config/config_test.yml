@@ -5,8 +5,7 @@ imports:
     - { resource: "@WBWDocumentBundle/Resources/config/services/filesystem_storage_provider.yml" }
 
 parameters:
-    locale: "en"
-
+    locale:                 "en"
     wbw.document.directory: "%kernel.project_dir%/../../../var/data"
 
 framework:
