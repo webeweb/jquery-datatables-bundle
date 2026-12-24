@@ -121,7 +121,7 @@ composer install
 Once all required libraries are installed then do:
 
 ```bash
-vendor/bin/phpunit lib/bootstrap/Tests
+php vendor/bin/phpunit lib/bootstrap/Tests
 ```
 
 ## License
