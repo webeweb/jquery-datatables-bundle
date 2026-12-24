@@ -10,12 +10,12 @@ WBW\Bundle\DocumentBundle\Entity\Document:
         name:
             -   Symfony\Component\Validator\Constraints\NotBlank:
                     message: "document.name.not_blank.message"
-                    groups:  "new"
+                    groups:  [ "new" ]
             -   Symfony\Component\Validator\Constraints\Length:
                     max:        255
                     maxMessage: "document.name.length.max_message"
-                    groups:     "new"
+                    groups:     [ "new" ]
         uploadedFile:
             -   Symfony\Component\Validator\Constraints\NotBlank:
                     message: "document.upload_file.not_blank.message"
-                    groups:  "upload"
+                    groups:  [ "upload" ]
